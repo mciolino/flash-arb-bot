@@ -20,8 +20,8 @@ pragma solidity 0.8.4;
 import '@openzeppelin/contracts/token/ERC20/IERC20.sol';
 import '@uniswap/v2-periphery/contracts/interfaces/IUniswapV2Router02.sol';
 
-import './interfaces/IERC3156FlashBorrower.sol';
-import './interfaces/IERC3156FlashLender.sol';
+import '@openzeppelin/contracts/interfaces/IERC3156FlashBorrower.sol';
+import '@openzeppelin/contracts/interfaces/IERC3156FlashLender.sol';
 
 contract ArbitragerV2 is IERC3156FlashBorrower {
     

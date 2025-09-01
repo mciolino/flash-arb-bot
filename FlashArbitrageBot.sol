@@ -18,13 +18,13 @@ pragma solidity 0.6.12;
 */
 
 // importing flash loan dependencies as per https://docs.aave.com/developers/tutorials/performing-a-flash-loan/...-with-remix
-import "https://github.com/aave/flashloan-box/blob/Remix/contracts/aave/FlashLoanReceiverBase.sol";
-import "https://github.com/aave/flashloan-box/blob/Remix/contracts/aave/ILendingPoolAddressesProvider.sol";
-import "https://github.com/aave/flashloan-box/blob/Remix/contracts/aave/ILendingPool.sol";
+import "@aave/protocol-v2/contracts/flashloan/base/FlashLoanReceiverBase.sol";
+import "@aave/protocol-v2/contracts/interfaces/ILendingPoolAddressesProvider.sol";
+import "@aave/protocol-v2/contracts/interfaces/ILendingPool.sol";
 
 // importing both Sushiswap V1 and Uniswap V2 Router02 dependencies
-import "https://github.com/sushiswap/sushiswap/blob/master/contracts/uniswapv2/interfaces/IUniswapV2Router02.sol";
-import "https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/contracts/math/SafeMath.sol";
+import "@uniswap/v2-periphery/contracts/interfaces/IUniswapV2Router02.sol";
+import "@openzeppelin/contracts/math/SafeMath.sol";
 
 contract FlashArbBot is FlashLoanReceiverBase {
 
